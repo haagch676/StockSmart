@@ -1,0 +1,23 @@
+# Local databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Generated reports
+restock_report.csv
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db

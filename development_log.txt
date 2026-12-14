@@ -1,0 +1,126 @@
+StockSmart - Development Log
+
+STAGE 1: PROJECT PLANNING
+
+Problem:
+Small businesses need an easier way to track inventory,
+identify product shortages, and estimate restocking costs.
+
+Intended User:
+Small business owners and inventory managers.
+
+Design Decisions:
+- Use Python and Tkinter for a desktop application.
+- Use SQLite for permanent data storage.
+- Use simulated coffee shop inventory data.
+- Include automatic inventory alerts.
+- Include recommended purchasing quantities.
+- Include a restocking budget planner.
+
+STAGE 2: INITIAL DEVELOPMENT
+
+Created the following application files:
+- main.py
+- database.py
+- inventory.py
+- sample_inventory.csv
+- test_inventory.py
+
+Used ChatGPT as a coding agent to help generate,
+organize, explain, and troubleshoot the Python code.
+
+Encountered a misspelled CSV filename that prevented
+the database from loading the sample inventory.
+
+The database initially contained zero products.
+Corrected the sample data file and recreated the
+empty database. Successfully loaded all 10 products.
+
+STAGE 3: APPLICATION FEATURES
+
+Implemented:
+- Interactive inventory dashboard
+- Automatic low-stock and out-of-stock alerts
+- Recommended purchasing quantities
+- Estimated restocking costs
+- Add, edit, and delete products
+- Receive and sell inventory
+- Product search and filtering
+- Individual product details
+- Restocking budget planner
+- Transaction history
+- CSV report exporting
+- Automatic data saving
+
+STAGE 4: USER INTERFACE IMPROVEMENTS
+
+During manual testing, I noticed that the inventory
+table was taking up too much space and hiding the
+product management buttons.
+
+I requested improvements to the layout so all
+buttons would remain accessible.
+
+I also wanted users to be able to click column
+headings to sort inventory.
+
+The coding agent helped implement ascending and
+descending sorting for all inventory columns.
+
+An indentation and code placement problem occurred
+while adding the sorting function.
+
+The interface code was corrected and updated so
+sorting would remain active when filtering or
+refreshing inventory.
+
+STAGE 5: TESTING AND TROUBLESHOOTING
+
+Manually tested the application functions.
+
+Created 18 automated tests to verify the business
+rules, calculations, data storage, and error handling.
+
+The first automated test run reported 18 errors
+because temporary database files could not be
+deleted while database connections remained open.
+
+Improved the database connection function to commit
+successful changes, roll back unsuccessful changes,
+and properly close connections.
+
+Encountered another error involving a missing
+unittest import. Replaced the test file with the
+corrected version.
+
+Final automated testing result:
+18 tests completed successfully.
+0 failures.
+0 errors.
+
+STAGE 6: FINAL DESIGN DECISIONS
+
+The application uses customizable stock thresholds
+instead of attempting to predict future demand.
+
+The budget planner prioritizes out-of-stock products
+and products with greater proportional shortages.
+
+The application recommends purchases but leaves
+the final purchasing decision to the business owner.
+
+Inventory is saved locally instead of requiring
+an online account or cloud database.
+
+The application uses Python standard library modules
+to make installation and use easier.
+
+STAGE 7: DOCUMENTATION
+
+Created a README containing:
+- Project overview
+- Application features
+- Installation and running instructions
+- Inventory management instructions
+- Automated testing instructions
+- Application limitations

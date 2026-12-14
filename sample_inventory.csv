@@ -1,0 +1,11 @@
+product_id,name,category,quantity,unit_cost,low_stock_threshold,target_stock
+1001,Coffee Cups,Supplies,15,0.25,20,100
+1002,Coffee Beans,Ingredients,4,12.50,5,25
+1003,Cup Lids,Supplies,0,0.15,20,100
+1004,Napkins,Supplies,150,0.05,50,200
+1005,Vanilla Syrup,Ingredients,8,7.50,5,15
+1006,Caramel Syrup,Ingredients,3,8.00,5,15
+1007,Paper Bags,Supplies,45,0.30,20,100
+1008,Chocolate Powder,Ingredients,2,9.50,5,20
+1009,Plastic Straws,Supplies,80,0.10,25,150
+1010,Tea Bags,Ingredients,30,0.40,10,50
